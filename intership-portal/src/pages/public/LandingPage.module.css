@@ -1,0 +1,146 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 60px 20px;
+  text-align: center;
+  color: #f8fafc;
+}
+ 
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+ 
+.mainHeading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 12px;
+  letter-spacing: 0.6px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.subHeading {
+  font-size: 1.15rem;
+  color: #e2e8f0;
+  margin-bottom: 60px;
+  max-width: 650px;
+  line-height: 1.6;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+ 
+.cardContainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 35px;
+  max-width: 1200px;
+  flex-wrap: nowrap; /* keep cards side by side */
+  overflow-x: auto;  /* allows scroll if more cards than fit */
+  padding-bottom: 20px;
+}
+ 
+.card {
+  flex: 0 0 300px; /* fixed width for side-by-side layout */
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(37, 99, 235, 0.3);
+}
+
+/* ----------- CARD CONTENT ----------- */
+.cardLink {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.cardHeading {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 12px;
+}
+
+.cardText {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* ----------- BUTTONS ----------- */
+.loginButton {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+  display: inline-block;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.loginButton:hover {
+  background: linear-gradient(90deg, #1d4ed8, #1e40af);
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(30, 64, 175, 0.4);
+}
+
+/* ----------- RESPONSIVE DESIGN ----------- */
+@media (max-width: 900px) {
+  .mainHeading {
+    font-size: 2.4rem;
+  }
+
+  .subHeading {
+    font-size: 1rem;
+  }
+
+  .card {
+    width: 90%;
+    padding: 30px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mainHeading {
+    font-size: 2rem;
+  }
+
+  .subHeading {
+    font-size: 0.95rem;
+  }
+
+  .loginButton {
+    width: 100%;
+    padding: 12px;
+  }
+}
